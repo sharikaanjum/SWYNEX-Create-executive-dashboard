@@ -40,7 +40,8 @@ No new data transformations or measures were needed for this task; the dashboard
 
 ## 5. Dashboard contents
 
-![Dashboard](03_evidence/01_dashboard_full_range.png)
+![Dashboard] <img width="1906" height="1111" alt="05_t04_reconciliation" src="https://github.com/user-attachments/assets/e3dece1e-3e84-43da-93fb-8626b56cd44e" />
+
 
 | Element | Type | Fields | Purpose |
 |---|---|---|---|
